@@ -1,0 +1,12 @@
+{
+  "arquivo": "audios\\1772754794088.wav",
+  "duracao_segundos": 8.0,
+  "energia_media": 0.0524,
+  "energia_desvio": 0.0418,
+  "pitch_medio": 295.82,
+  "pitch_desvio": 331.26,
+  "taxa_pausas": 0.295,
+  "score_ansiedade_vocal": 1.0,
+  "score_trauma_vocal": 1.0,
+  "observacao": "Análise vocal baseada em energia, pausas e variação de pitch. Serve apenas como apoio de triagem."
+}

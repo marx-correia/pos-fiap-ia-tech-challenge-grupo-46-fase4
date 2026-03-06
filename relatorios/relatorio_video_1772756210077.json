@@ -1,0 +1,18 @@
+{
+  "arquivo": "videos/1772756210077.mp4",
+  "frames_totais": 96,
+  "frames_analisados": 7,
+  "emocao_predominante": "sad",
+  "score_desconforto": 0.229,
+  "score_risco_violencia": 0.236,
+  "distribuicao_emocoes": {
+    "fear": 2,
+    "sad": 3,
+    "angry": 0,
+    "surprise": 0,
+    "neutral": 2,
+    "happy": 0,
+    "disgust": 0
+  },
+  "observacao": "Análise visual baseada em emoções faciais predominantes. Scores altos sugerem alerta, mas scores baixos não descartam totalmente situações de risco. Serve apenas como apoio de triagem."
+}
