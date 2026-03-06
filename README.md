@@ -8,12 +8,12 @@ Monitoramento automatizado para detecção de sinais de risco ou vulnerabilidade
 ---
 
 ## Integrantes do Grupo 46
-- **Marx Engels Antunes Correia**  
-  marx.correia@solutis.com.br
-- **Moacir Maciel Neto**  
-  moacir.neto@solutis.com.br
-- **Kaliston Silvanio de Sousa**  
-  kaliston.sousa@solutis.com.br
+Marx Engels Antunes Correia marx.correia@solutis.com.br RM: 366404
+
+Moacir Maciel Neto moacir.neto@solutis.com.br RM: 366374
+
+Kaliston Silvanio de Sousa kaliston.sousa@solutis.com.br RM: 366377 
+
 
 ---
 
